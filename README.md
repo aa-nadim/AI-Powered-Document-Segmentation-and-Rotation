@@ -1,5 +1,7 @@
 # **SmartDocuFix** – Intelligent Document Detection & Rotation Correction 
 
+> **Credit:** This is not my original work. Copyright belongs to Md Bikasuzzaman ([Bikas0](https://github.com/Bikas0)). The code comes from [polok-dev98/AI-Powered-Document-Segmentation-and-Rotation](https://github.com/polok-dev98/AI-Powered-Document-Segmentation-and-Rotation). MIT License, see [LICENSE.txt](LICENSE.txt).
+
 This project is designed to segment documents from images using the **YOLOv11 segmentation model** and correct their orientation if they are rotated, similar to **CamScanner**. The model is trained on various types of documents and integrated into a **Flask** web application for easy usage.  
 
 ## 🚀 Features  
